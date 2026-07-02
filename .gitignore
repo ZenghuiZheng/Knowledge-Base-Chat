@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local config and secrets
+.env
+*.env.local
+
+# Flask / database runtime data
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# User data and generated indexes
+uploads/
+faiss_index/
+
+# Local agent/process notes
+docs/superpowers/
+
+# Local model weights
+BAAI/
+*.bin
+*.safetensors
+
+# Frontend dependencies and generated files
+vue_fronted/node_modules/
+vue_fronted/dist/
+vue_fronted/.vite/
+vue_fronted/.history/
+
+# Logs and caches
+*.log
+.cache/
+.npm-cache/
+.ms-playwright/
+.codex-run/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
