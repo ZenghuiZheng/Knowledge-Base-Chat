@@ -55,7 +55,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/ZenghuiZheng/Knowledge-Base-Chat-AI.git
+git clone https://github.com/ZenghuiZheng/Knowledge-Base-Chat.git
 cd chat-project
 ```
 
